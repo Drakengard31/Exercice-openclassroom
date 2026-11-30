@@ -1,0 +1,66 @@
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.imageContainer {
+    position: relative;
+    height: 200px;
+}
+
+.image {
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #99e2d0;
+    color: #008766;
+    padding: 7px 12px;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cardContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.cardContent h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+.cardContent p {
+    margin: 0;
+    font-size: 16px;
+}
+.likeButton,
+.liked {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 30px;
+    transition: color 0.2s ease;
+}
+
+.likeButton {
+    color: #333;
+}
+
+.liked {
+    color: #9356dc;
+}
+
+.likeButton:hover,
+.liked:hover {
+    transform: scale(1.1);
+}
